@@ -1,0 +1,43 @@
+# Git 相關
+.git
+.gitignore
+.gitattributes
+
+# 建置輸出
+**/bin/
+**/obj/
+**/out/
+
+# 測試專案
+**/tests/
+**/*.Tests/
+
+# 開發工具
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# 日誌檔案
+*.log
+logs/
+
+# 暫存檔案
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# 環境變數檔案
+.env
+.env.local
+.env.*.local
+
+# 其他
+README.md
+*.md
+docker-compose.yml
+Dockerfile
+.dockerignore

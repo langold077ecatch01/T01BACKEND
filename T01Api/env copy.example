@@ -1,0 +1,13 @@
+# 資料庫連線設定
+DB_PASSWORD=YourStrongPassword123!
+DB_CONNECTION_STRING=Server=mssql,1433;Database=T01ApiDB;User Id=sa;Password=YourStrongPassword123!;TrustServerCertificate=true;
+
+# ASP.NET Core 環境設定
+ASPNETCORE_ENVIRONMENT=Development
+
+# API 設定
+API_PORT=5000
+API_HTTPS_PORT=5001
+
+# 其他設定
+LOG_LEVEL=Information
